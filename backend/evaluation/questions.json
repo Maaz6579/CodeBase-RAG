@@ -1,0 +1,17 @@
+[
+  {"question":"Where is authenticate_user defined?","expected_paths":["auth.py"],"type":"exact_symbol"},
+  {"question":"How does the code verify a login token?","expected_paths":["auth.py"],"type":"paraphrase"},
+  {"question":"Which function returns the current user?","expected_paths":["auth.py"],"type":"exact_symbol"},
+  {"question":"How are uploaded repositories unpacked safely?","expected_paths":["archive.py"],"type":"component"},
+  {"question":"What prevents archive path traversal?","expected_paths":["archive.py"],"type":"security"},
+  {"question":"How does indexing connect files to chunks?","expected_paths":["indexer.py","db.py"],"type":"multiple_files"},
+  {"question":"Where is FTS5 configured?","expected_paths":["db.py","search.py"],"type":"relationship"},
+  {"question":"How does the UI open a cited source?","expected_paths":["page.tsx"],"type":"ui"},
+  {"question":"How are unsupported binaries excluded?","expected_paths":["ignore.py"],"type":"filtering"},
+  {"question":"What is the configured LLM model?","expected_paths":[],"type":"insufficient"},
+  {"question":"How does GitHub importing handle private credentials?","expected_paths":["archive.py"],"type":"security"},
+  {"question":"How are line numbers preserved?","expected_paths":["chunker.py","indexer.py"],"type":"metadata"},
+  {"question":"What happens when no AI provider exists?","expected_paths":["main.py","providers.py"],"type":"fallback"},
+  {"question":"How are repositories isolated during search?","expected_paths":["search.py","main.py"],"type":"isolation"},
+  {"question":"What dependency graph does this project build?","expected_paths":[],"type":"insufficient"}
+]
